@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Minecraft Game</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            text-align: center;
+            background-color: #87CEEB;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 15px;
+            font-size: 24px;
+        }
+
+        #toolbar {
+            margin: 10px;
+        }
+
+        #toolbar button {
+            padding: 8px 15px;
+            margin: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        #game {
+            display: grid;
+            grid-template-columns: repeat(20, 30px);
+            grid-template-rows: repeat(15, 30px);
+            gap: 1px;
+            justify-content: center;
+            margin: 20px auto;
+        }
+
+        .cell {
+            width: 30px;
+            height: 30px;
+            background-color: #8B4513; /* dirt */
+        }
+
+        .grass {
+            background: linear-gradient(green 40%, #8B4513 40%);
+        }
+
+        .stone {
+            background-color: gray;
+        }
+
+        .water {
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<header>Minecraft Mini Game ⛏️</header>
+
+<div id="toolbar">
+    <button onclick="selectBlock('grass')">Grass</button>
+    <button onclick="selectBlock('stone')">Stone</button>
+    <button onclick="selectBlock('water')">Water</button>
+    <button onclick="selectBlock('erase')">Erase</button>
+</div>
+
+<div id="game"></div>
+
+<script>
+    const game = document.getElementById("game");
+    let selectedBlock = "grass";
+
+    function selectBlock(type) {
+        selectedBlock = type;
+    }
+
+    // Create 20x15 grid
+    for (let i = 0; i < 300; i++) {
+        let cell = document.createElement("div");
+        cell.classList.add("cell");
+
+        cell.addEventListener("click", function () {
+            if (selectedBlock === "erase") {
+                cell.className = "cell";
+            } else {
+                cell.className = "cell " + selectedBlock;
+            }
+        });
+
+        game.appendChild(cell);
+    }
+</script>
+
+</body>
+</html>

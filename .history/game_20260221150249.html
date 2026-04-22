@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Minecraft Mini Game</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: #87CEEB;
+        }
+
+        h1 {
+            color: darkgreen;
+        }
+
+        #game {
+            display: grid;
+            grid-template-columns: repeat(10, 40px);
+            grid-gap: 2px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .block {
+            width: 40px;
+            height: 40px;
+            background-color: #8B4513;
+        }
+
+        .empty {
+            width: 40px;
+            height: 40px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Minecraft Mini Game</h1>
+
+    <button onclick="addBlock()">Add Block</button>
+    <button onclick="removeBlock()">Remove Block</button>
+
+    <div id="game"></div>
+
+    <script>
+        const game = document.getElementById("game");
+        let blocks = 0;
+
+        function createGrid() {
+            game.innerHTML = "";
+            for (let i = 0; i < 100; i++) {
+                const div = document.createElement("div");
+                div.className = i < blocks ? "block" : "empty";
+                game.appendChild(div);
+            }
+        }
+
+        function addBlock() {
+            if (blocks < 100) {
+                blocks++;
+                createGrid();
+            }
+        }
+
+        function removeBlock() {
+            if (blocks > 0) {
+                blocks--;
+                createGrid();
+            }
+        }
+
+        createGrid();
+    </script>
+
+</body>
+</html>

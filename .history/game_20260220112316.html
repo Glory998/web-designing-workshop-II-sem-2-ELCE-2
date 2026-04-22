@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Minecraft</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background-color: #87CEEB;
+    }
+
+    h2 {
+      margin-top: 10px;
+    }
+
+    #toolbar button {
+      margin: 5px;
+      padding: 8px 15px;
+      cursor: pointer;
+    }
+
+    #game {
+      display: grid;
+      grid-template-columns: repeat(20, 30px);
+      grid-template-rows: repeat(15, 30px);
+      gap: 1px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .cell {
+      width: 30px;
+      height: 30px;
+      background-color: #8B4513; /* dirt */
+    }
+
+    .grass {
+      background-color: green;
+    }
+
+    .stone {
+      background-color: gray;
+    }
+
+    .water {
+      background-color: blue;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Mini Minecraft ⛏️</h2>
+
+<div id="toolbar">
+  <button onclick="setBlock('grass')">Grass</button>
+  <button onclick="setBlock('stone')">Stone</button>
+  <button onclick="setBlock('water')">Water</button>
+  <button onclick="setBlock('erase')">Erase</button>
+</div>
+
+<div id="game"></div>
+
+<script>
+  const game = document.getElementById("game");
+  let selectedBlock = "grass";
+
+  function setBlock(type) {
+    selectedBlock = type;
+  }
+
+  // Create grid
+  for (let i = 0; i < 300; i++) {
+    let cell = document.createElement("div");
+    cell.classList.add("cell");
+
+    cell.addEventListener("click", function () {
+      if (selectedBlock === "erase") {
+        cell.className = "cell";
+      } else {
+        cell.className = "cell " + selectedBlock;
+      }
+    });
+
+    game.appendChild(cell);
+  }
+</script>
+
+</body>
+</html>

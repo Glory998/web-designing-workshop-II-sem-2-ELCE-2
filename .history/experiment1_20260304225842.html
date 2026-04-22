@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Student Result Calculator </title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            width: 400px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input, button {
+            padding: 8px;
+            margin: 5px;
+            width: 90%;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+        #result {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Student Result Calculator</h2>
+    
+    <input type="number" id="subjects" placeholder="Enter number of subjects">
+    <button onclick="calculateResult()">Calculate</button>
+    
+    <div id="result"></div>
+</div>
+
+<script>
+function calculateResult() {
+    let numSubjects = document.getElementById("subjects").value;
+    numSubjects = parseInt(numSubjects);
+
+    let total = 0;
+
+    
+    for (let i = 1; i <= numSubjects; i++) {
+        let marks = prompt("Enter marks for Subject " + i);
+        marks = parseFloat(marks);
+        total = total + marks;
+    }
+
+    let average = total / numSubjects;
+
+    let grade;
+    let resultStatus;
+
+    
+    if (average >= 80) {
+        grade = "A";
+    } else if (average >= 60) {
+        grade = "B";
+    } else if (average >= 40) {
+        grade = "C";
+    } else {
+        grade = "Fail";
+    }
+
+    
+    if (average >= 40) {
+        resultStatus = "Pass";
+    } else {
+        resultStatus = "Fail";
+    }
+
+    
+    document.getElementById("result").innerHTML =
+        "Total Marks: " + total + "<br>" +
+        "Average Marks: " + average.toFixed(2) + "<br>" +
+        "Grade: " + grade + "<br>" +
+        "Result: " + resultStatus;
+}
+</script>
+
+</body>
+</html>
