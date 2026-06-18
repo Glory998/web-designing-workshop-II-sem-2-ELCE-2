@@ -1,0 +1,38 @@
+body {
+  margin: 30;
+  background-color: #7f807f;
+  font-family: Arial, sans-serif;
+  color: rgb(235, 234, 240);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 25px;
+  text-align: center;
+  line-height: 50px;
+}
+
+.card {
+  background-color: #1e293b;
+  width: 350px;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.card h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 18px;
+}
