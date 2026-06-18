@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Minecraft Clone</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: white;
+    }
+
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #1a1a1a;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .buy-btn {
+      padding: 8px 20px;
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to bottom, #222, #333);
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .deal-btn {
+      margin-top: 30px;
+      padding: 12px 25px;
+      font-size: 18px;
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+
+    .deal-btn:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="navbar">
+    <div class="logo">MINECRAFT</div>
+    <button class="buy-btn" onclick="buyNow()">BUY</button>
+  </div>
+
+  
+  <div class="hero">
+    <h1>Lunar New Year</h1>
+    <p>Celebrate the Year of the Horse with curated content and get free skins!</p>
+    <button class="deal-btn" onclick="seeDeals()">SEE DEALS</button>
+  </div>
+
+  <script>
+    function buyNow() {
+      alert("Redirecting to Buy Page...");
+    }
+
+    function seeDeals() {
+      alert("Showing Deals Page...");
+    }
+  </script>
+
+</body>
+</html>

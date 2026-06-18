@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Employee Management System</title>
+<link rel="stylesheet" href="experiment2.css">
+</head>
+
+<body>
+<h2>Employee Management System</h2>
+
+<input type="text" id="name" placeholder="Employee Name">
+<input type="text" id="id" placeholder="Employee ID">
+<input type="number" id="salary" placeholder="Salary">
+<input type="text" id="dept" placeholder="Department">
+
+<br>
+
+<button onclick="addEmployee()">Add Employee</button>
+<button onclick="displayEmployees()">Display All</button>
+<button onclick="filterSalary()">Salary > 50000</button>
+<button onclick="totalSalary()">Total Salary</button>
+<button onclick="averageSalary()">Average Salary</button>
+<button onclick="countDepartment()">Count by Department</button>
+
+<div id="output"></div>
+
+<script>
+
+let employees = [];
+
+function addEmployee(){
+
+let name = document.getElementById("name").value;
+let id = document.getElementById("id").value;
+let salary = Number(document.getElementById("salary").value);
+let dept = document.getElementById("dept").value;
+
+let emp = {
+name:name,
+id:id,
+salary:salary,
+department:dept
+};
+
+employees.push(emp);
+
+alert("Employee Added");
+}
+<script src="experiment2.js"></script>
+
+
+
+

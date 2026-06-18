@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Study Portal</title>
+   <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Student Study Material Portal</h1>
+
+    <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+</header>
+
+<div class="container">
+
+    <!-- Search Bar -->
+    <input type="text" id="searchBox" placeholder="Search Notes..." onkeyup="searchNotes()">
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button onclick="showSection('notes')">Notes</button>
+        <button onclick="showSection('syllabus')">Syllabus</button>
+        <button onclick="showSection('papers')">Previous Year Papers</button>
+        <button onclick="showSection('downloads')">Downloads</button>
+    </div>
+
+    <!-- CONTENT -->
+    <div id="notes" class="box">
+        <h2>Notes</h2>
+        <ul id="notesList">
+            <li>HTML Notes</li>
+            <li>CSS Notes</li>
+            <li>JavaScript Notes</li>
+            <li>Python Basics Notes</li>
+        </ul>
+    </div>
+
+    <div id="syllabus" class="box" style="display:none;">
+        <h2>Syllabus</h2>
+        <p>Engineering All Semester Syllabus</p>
+        <a href="#">⬇ Download Syllabus PDF</a>
+    </div>
+
+    <div id="papers" class="box" style="display:none;">
+        <h2>Previous Year Papers</h2>
+        <p>2024 Exam Paper</p>
+        <p>2025 Exam Paper</p>
+    </div>
+
+    <div id="downloads" class="box" style="display:none;">
+        <h2>Downloads</h2>
+        <p>Important Study Materials</p>
+        <a href="#">Download Notes Pack</a>
+    </div>
+
+</div>
+
+<script src="project.js"></script>
+</body>
+</html>

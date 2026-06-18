@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Minecraft Clone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #111;
+            color: white;
+        }
+
+        
+        header {
+            background-color: #1c1c1c;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        nav ul li {
+            cursor: pointer;
+            position: relative;
+        }
+
+        nav ul li:hover {
+            color: #00ff00;
+        }
+
+        .buy-btn {
+            background-color: #00aa00;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .buy-btn:hover {
+            background-color: #00ff00;
+            color: black;
+        }
+
+        
+        .dropdown {
+            display: none;
+            position: absolute;
+            top: 30px;
+            background: #333;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .dropdown p {
+            padding: 5px 10px;
+        }
+
+        .dropdown p:hover {
+            background: #444;
+        }
+
+        
+        .banner {
+            height: 500px;
+            background: url('https://images.unsplash.com/photo-1614850715649-1d0106293bd1') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            padding-left: 50px;
+        }
+
+        .banner-content {
+            background: rgba(0,0,0,0.7);
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .banner h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .banner button {
+            padding: 10px 20px;
+            background: #00aa00;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .banner button:hover {
+            background: #00ff00;
+        }
+
+        @media(max-width: 768px){
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MINECRAFT</div>
+
+    <nav>
+        <ul>
+            <li onclick="toggleDropdown()">GAMES ▼
+                <div class="dropdown" id="gameMenu">
+                    <p>Java Edition</p>
+                    <p>Bedrock Edition</p>
+                </div>
+            </li>
+            <li>SHOP</li>
+            <li>NEWS</li>
+            <li>SUPPORT</li>
+            <li class="buy-btn">BUY NOW</li>
+        </ul>
+    </nav>
+</header>
+
+<section class="banner">
+    <div class="banner-content">
+        <h1>Lunar New Year</h1>
+        <p>Celebrate the Year of the Dragon with special skins!</p>
+        <br>
+        <button onclick="alert('Game Purchase Page')">Explore Now</button>
+    </div>
+</section>
+
+<script>
+    function toggleDropdown() {
+        var menu = document.getElementById("gameMenu");
+        if (menu.style.display === "block") {
+            menu.style.display = "none";
+        } else {
+            menu.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>

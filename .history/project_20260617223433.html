@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Study Material Portal</title>
+
+<link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Student Study Material Portal</h1>
+    <button id="darkBtn">🌙 Dark Mode</button>
+</header>
+
+<div class="search-box">
+    <input type="text" id="searchInput"
+    placeholder="Search Notes..." onkeyup="searchNotes()">
+</div>
+
+<div class="menu">
+    <button onclick="showSection('notes')" class="blue">📄 Notes</button>
+    <button onclick="showSection('syllabus')" class="green">📑 Syllabus</button>
+    <button onclick="showSection('papers')" class="purple">📚 Previous Year Papers</button>
+    <button onclick="showSection('downloads')" class="orange">⬇ Downloads</button>
+</div>
+
+<div class="container">
+
+    <div class="main-content">
+
+        <div id="notes" class="card section">
+            <h2>Notes</h2>
+
+            <div class="note">
+                <span>HTML Notes</span>
+                <button>Download</button>
+            </div>
+
+            <div class="note">
+                <span>CSS Notes</span>
+                <button>Download</button>
+            </div>
+
+            <div class="note">
+                <span>JavaScript Notes</span>
+                <button>Download</button>
+            </div>
+
+            <div class="note">
+                <span>Python Basics Notes</span>
+                <button>Download</button>
+            </div>
+        </div>
+
+        <div id="syllabus" class="card section" style="display:none;">
+            <h2>Syllabus</h2>
+            <p>B.Tech AI Semester Syllabus PDF</p>
+            <button>Download PDF</button>
+        </div>
+
+        <div id="papers" class="card section" style="display:none;">
+            <h2>Previous Year Papers</h2>
+            <p>2024 Question Paper</p>
+            <p>2025 Question Paper</p>
+        </div>
+
+        <div id="downloads" class="card section" style="display:none;">
+            <h2>Downloads</h2>
+            <p>Study Materials Available Here</p>
+        </div>
+
+        <div class="update">
+            🔔 Stay Updated! New notes and papers are uploaded regularly.
+        </div>
+
+    </div>
+
+    <div class="sidebar">
+
+        <div class="card">
+            <h2>About Portal</h2>
+            <p>
+                This portal provides Notes, Syllabus,
+                Previous Year Papers and Downloads
+                for students.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Quick Links</h2>
+            <ul>
+                <li>🏠 Home</li>
+                <li>👥 About Us</li>
+                <li>✉ Contact Us</li>
+                <li>❓ Help Center</li>
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Student Study Material Portal |
+    Developed by Glory Singh
+</footer>
+
+<script src="project.js"></script>
+
+</body>
+</html>

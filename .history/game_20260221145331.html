@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Minecraft Clone</title>
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#1c1c1c;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.buy-btn{
+    background:#3fa63f;
+    padding:10px 20px;
+    border:none;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.hero{
+    height:90vh;
+    background:url('https://images.unsplash.com/photo-1605902711622-cfb43c44367f') no-repeat center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.7);
+    padding:40px;
+    border-radius:10px;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.hero-content button{
+    padding:12px 25px;
+    font-size:18px;
+    background:#3fa63f;
+    border:none;
+    color:white;
+    cursor:pointer;
+}
+
+
+.features{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.features h2{
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+}
+
+.card{
+    background:#222;
+    padding:30px;
+    width:250px;
+    border-radius:10px;
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.footer{
+    background:#1c1c1c;
+    padding:20px;
+    text-align:center;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">MINECRAFT</div>
+    <div class="nav-links">
+        <a href="#">GAMES</a>
+        <a href="#">SHOP</a>
+        <a href="#">NEWS</a>
+        <a href="#">SUPPORT</a>
+    </div>
+    <button class="buy-btn" onclick="buyNow()">BUY NOW</button>
+</div>
+
+<div class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Minecraft</h1>
+        <p>Explore infinite worlds and build everything you can imagine.</p>
+        <a href="game.html">
+    <button>Play Now</button>
+</a>
+    </div>
+</div>
+
+<div class="features">
+    <h2>Game Features</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Survival Mode</h3>
+            <p>Gather resources and survive against mobs.</p>
+        </div>
+        <div class="card">
+            <h3>Creative Mode</h3>
+            <p>Unlimited blocks and endless imagination.</p>
+        </div>
+        <div class="card">
+            <h3>Multiplayer</h3>
+            <p>Play with friends across the world.</p>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    © 2026 Minecraft Clone Website
+</div>
+
+<script>
+function buyNow(){
+    alert("Redirecting to purchase page...");
+}
+
+function playNow(){
+    window.location.href = "game.html";
+}
+</script>
+
+</body>
+</html>

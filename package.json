@@ -1,0 +1,20 @@
+{
+  "name": "web-designing-elce-2",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Glory998/web-designing-workshop-II-sem-2-ELCE-2#readme",
+  "bugs": {
+    "url": "https://github.com/Glory998/web-designing-workshop-II-sem-2-ELCE-2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Glory998/web-designing-workshop-II-sem-2-ELCE-2.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "assesment1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

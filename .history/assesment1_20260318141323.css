@@ -1,0 +1,23 @@
+body{
+    font-family: arial;
+    background: #f4f4f4;
+    text-align: center;
+}
+h2{
+color: #d96565
+}
+.form input {
+    margin: 5px;
+    padding: 8px;
+}
+button {
+    margin: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+#output {
+    margin-top: 20px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #ccc
+}
